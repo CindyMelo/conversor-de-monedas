@@ -9,7 +9,7 @@ import java.net.http.HttpRequest;
 import java.net.http.HttpResponse;
 // Se crea una clase para conectar la API.
 public class conexionApi {
-    private static final String API_KEY = "e0c559689d1d07c53b819b63";
+    private static final String API_KEY = CONTRASENA;
 // Metodo que devuelve la tasa de cambio entre dos monedas.
     public static double getTasaDeCambio(String monedaBase, String monedaFinal){
         // Construcción de la URL.
@@ -40,3 +40,4 @@ public class conexionApi {
 
     }
 }
+
